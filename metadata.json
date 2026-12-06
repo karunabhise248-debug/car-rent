@@ -1,0 +1,6 @@
+{
+  "name": "SwiftDrive Car Rentals",
+  "description": "Self-drive car rental storefront and fleet management portal with Indian Rupee pricing, booking calculator, user accounts, and browser localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
